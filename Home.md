@@ -14,10 +14,10 @@ Welcome to the trainingsplan wiki!
 TODO
 
 ## Usage of stats page
-> Select an exercise you wanna analyze from the dropdown field (**The exercise needs to have a history of more than two days in order to show up**) 
-> Select which checks you wanna have analyzed, e.g. you only wanna track your exercise weight, uncheck all other and so on
-> Additionally if you wanna analyze multiple checks, e.g. weight and reps, but you wanna value the weight more, increase the factor or the weight
-> If you wonder exactly how your stats changed, you can click on the button/s on the right site
+1. Select an exercise you wanna analyze from the dropdown field (**The exercise needs to have a history of more than two days in order to show up**) 
+2.  Select which checks you wanna have analyzed, e.g. you only wanna track your exercise weight, uncheck all other and so on
+3. Additionally if you wanna analyze multiple checks, e.g. weight and reps, but you wanna value the weight more, increase the factor or the weight
+4. If you wonder exactly how your stats changed, you can click on the button/s on the right site
 TODO add pictures
 
 
