@@ -8,6 +8,7 @@ Your trainig depends on so many different factors:
 - eat
 - weather
 - ...
+
 It makes no sense to track every single rep, and every single set
 
 
