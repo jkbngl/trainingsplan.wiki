@@ -2,6 +2,16 @@ Welcome to the trainingsplan wiki!
 
 # What is **TI/ Trainingplan Intelligence**?
 
+Your trainig depends on so many different factors:
+- form on the day
+- sleep
+- eat
+- weather
+- ...
+It makes no sense to track every single rep, and every single set
+
+
+
 ## What is TI for and for what not?
 * It should track your general perfomance while in the gym
 * It should allow you to get a overview or your stats
