@@ -31,6 +31,8 @@ TODO
 4. If you wonder exactly how your stats changed, you can click on the button/s on the right site
 TODO add pictures
 
+## Usage of Bodymass Input Tool page
+TODO
 
 # What is on the roadmap
 
